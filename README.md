@@ -15,6 +15,7 @@
 | Requisito | Detalle |
 |---|---|
 | Edición de entrada | Android 1.3.6 (136) · APK completo con OBB y ARMv7 |
+| Firmware compatible | **DavOS** · Compatibilidad indicada por Dani |
 | Sistema | Linux ARM con ejecución ARMhf de 32 bits |
 | Adaptador | 116.7 MiB de descarga · 281.2 MiB descomprimido, sin contar tus datos |
 | Carpeta de entrada | `ports/fifa14/gamedata/` |
