@@ -4,9 +4,11 @@
 
 **Adaptador de Dani · v2.3** · Juega la edición Android con mando físico. La navegación cambia automáticamente entre los menús y el partido. La versión 2.3 permite apuntar y cargar penales y tiros libres.
 
+**Estado en PortsDani · 100 % · Publicado**
+
 **[Descargar fifa-14-r36s.zip](https://github.com/Riosporteador124/fifa-14-r36s/releases/download/r36s-2026-12-27/fifa-14-r36s.zip)** · [Lanzamientos](https://github.com/Riosporteador124/fifa-14-r36s/releases)
 
-[Instalación](#instalación) · [Controles](#controles) · [Rendimiento](#compatibilidad-y-rendimiento) · [Partidas y ayuda](#partidas-y-diagnóstico) · [Código](#código-del-adaptador) · [Licencias](#licencias-y-créditos)
+[Instalación](#instalación) · [Controles](#controles) · [Rendimiento](#compatibilidad-y-rendimiento) · [Partidas y ayuda](#partidas-y-diagnóstico) · [Código](#código-del-adaptador) · [Contribuidores](#contribuidores) · [Licencias](#licencias-y-créditos)
 
 > Necesitas tu propia copia del juego. Descarga **fifa-14-r36s.zip** en Releases. Los archivos automáticos «Source code» de GitHub solo contienen el repositorio. Respalda tus partidas y datos originales antes de instalar.
 
@@ -26,7 +28,7 @@
 
 **SHA-256 del APK base** · `e682d05ca382454f0198b3377d84933ae08987c5cda705c5811711bea51c09`. Este valor identifica el APK de entrada. El ZIP del adaptador tiene una suma distinta.
 
-> Guarda el APK en el PC. El preparador puede retirar los archivos de entrada tras validar la instalación. No crea copias de seguridad automáticas.
+> Guarda el APK en el PC. En la consola, el preparador elimina de `gamedata/` los archivos de entrada usados cuando termina y verifica la instalación. Si falla o se cancela, los conserva para reanudarla. No crea copias de seguridad automáticas.
 
 ## Controles
 
@@ -65,6 +67,15 @@ El cambio entre menús y partido es automático. El cursor libre se desactiva al
 
 ## Compatibilidad y rendimiento
 
+| Escena | Mediana en R36S Max |
+|---|---|
+| Penales | 29,98 FPS |
+| Partido rápido | Alrededor de 29 FPS |
+
+La trayectoria de los penales se comprobó en consola. Para los tiros libres se simularon 27 secuencias del motor. Queda pendiente comprobar una falta real durante un partido. Hay pruebas en dArkOS4Clone y falta validar físicamente la versión 2.3 en dArkOS RE.
+
+Las cifras de la guía de PortsDani corresponden a estas escenas. El rendimiento puede variar según la zona, la temperatura y el firmware.
+
 El motor se ejecuta en ARM de 32 bits. El kernel debe admitir ARMhf aunque el sistema sea ARM64. El contador muestra los FPS medidos frente al límite de 30. Una lectura de 24/30 indica 24 FPS en ese momento.
 
 El LEEME registra pruebas de navegación de v2.2 en R36S Max con dArkOS, RK3326 y pantalla de 720 × 720. La revisión v2.3 añade los tiros a balón parado. Otros firmwares y mods requieren comprobación individual.
@@ -75,7 +86,7 @@ Prueba primero la base. Coloca en `fifa14/gamedata/mod/` un único `main.136.com
 
 ## Partidas y diagnóstico
 
-Conserva `fifa14/userdata/` y haz una copia de la carpeta completa antes de actualizar. Si vuelve al menú, guarda `fifa14/log.txt` antes de intentar otro arranque.
+Conserva `fifa14/userdata/`, `fifa14/home/` y `fifa14/saves/` si existen y haz una copia de la carpeta completa antes de actualizar. Si vuelve al menú, guarda `fifa14/log.txt` antes de intentar otro arranque.
 
 | Síntoma | Qué revisar |
 |---|---|
@@ -115,9 +126,34 @@ La carpeta [src/](src/) recoge archivos del adaptador para consulta. El ZIP de R
 
 Para [informar de un problema](https://github.com/Riosporteador124/fifa-14-r36s/issues), indica consola, firmware, versión del adaptador, edición de entrada y pasos para reproducirlo. Adjunta solo el fragmento pertinente del registro después de quitar datos personales. Evita subir archivos del juego o partidas.
 
+<details>
+<summary>Plantilla para informar de un problema</summary>
+
+```text
+Juego y revisión del adaptador —
+Modelo de consola y firmware —
+Versión del juego original —
+Preparación en consola o Windows —
+Instalación nueva o actualización —
+Zona, misión o menú donde ocurrió —
+Tiempo aproximado desde que abrí el juego —
+Pasos para repetir el problema —
+Resultado esperado y qué ocurrió —
+FPS medidos, si corresponde —
+Registro o captura adjunta —
+```
+
+</details>
+
+## Contribuidores
+
+- **[Dani](https://github.com/Riosporteador124)** · Autor y responsable de la adaptación.
+- **ChatGPT (OpenAI)** · Asistencia con IA en la revisión técnica y la documentación.
+- **Gemini (Google)** · Asistencia con IA durante el desarrollo del proyecto.
+
 ## Licencias y créditos
 
-**Adaptación de Dani (Riosporteador124)** · Proyecto independiente. Los nombres y recursos del juego pertenecen a sus respectivos titulares. Los avisos de cada componente se conservan por separado.
+Este proyecto es independiente. Los nombres y recursos del juego pertenecen a sus respectivos titulares. Los avisos de cada componente se conservan por separado.
 
 - **Cargador nativo** · [Avisos de procedencia y autores](avisos/license/ea-native-host-NOTICE.md) y [GNU GPL v3](avisos/license/ea-native-host.txt). El aviso acredita a EapRules y detalla los componentes con licencias propias.
 - **NextOS** · [Aviso original](avisos/licenses/NextOS-NOTICE.md) y [GPL v3](avisos/licenses/NextOS-LICENSE). El [aviso de Dani](avisos/licenses/ADAPTER-NOTICE.txt) explica las referencias heredadas a otros proyectos.
