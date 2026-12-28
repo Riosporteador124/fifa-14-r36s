@@ -1,14 +1,21 @@
-# FIFA 14 · R36S
+<h1 align="center">FIFA 14</h1>
+<p align="center"><strong>Port por Dani · R36S y R36 Max</strong><br>Android · v2.3 · ≈ 29,5 FPS estimados</p>
+<p align="center">
+  <a href="https://github.com/Riosporteador124/fifa-14-r36s/releases/tag/r36s-2026-12-27"><img src="portada.webp" width="620" alt="Dani · FIF4 14 · R36S Port"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Riosporteador124/fifa-14-r36s/releases/download/r36s-2026-12-27/fifa-14-r36s.zip"><img src="https://img.shields.io/badge/Descargar_port-ZIP-c81f35?style=for-the-badge" alt="Descargar port en ZIP"></a>
+  <a href="https://riosporteador124.github.io/ports-by-dani/#ports"><img src="https://img.shields.io/badge/Ports_by_Dani-Catálogo-24292f?style=for-the-badge" alt="Catálogo de Ports by Dani"></a>
+</p>
+<p align="center"><a href="#instalación">Instalación</a> · <a href="#controles">Controles</a> · <a href="#partidas-y-diagnóstico">Ayuda</a> · <a href="https://github.com/Riosporteador124/fifa-14-r36s/releases/tag/r36s-2026-12-27">Ver release</a></p>
 
-![Dani · FIF4 14 · R36S Port](portada.webp)
+**Sistemas compatibles según Dani** · dArkOSClone · ArkOSClone · dArkOSRE · dArkOSEN · DavOS
 
-**Adaptador de Dani · v2.3** · Juega la edición Android con mando físico. La navegación cambia automáticamente entre los menús y el partido. La versión 2.3 permite apuntar y cargar penales y tiros libres.
+**Port de Dani · v2.3** · Juega la edición Android con mando físico. La navegación cambia automáticamente entre los menús y el partido. La versión 2.3 permite apuntar y cargar penales y tiros libres.
 
 **Estado en PortsDani · 100 % · Publicado**
 
-**[Descargar fifa-14-r36s.zip](https://github.com/Riosporteador124/fifa-14-r36s/releases/download/r36s-2026-12-27/fifa-14-r36s.zip)** · [Lanzamientos](https://github.com/Riosporteador124/fifa-14-r36s/releases)
-
-[Instalación](#instalación) · [Controles](#controles) · [Rendimiento](#compatibilidad-y-rendimiento) · [Partidas y ayuda](#partidas-y-diagnóstico) · [Código](#código-del-adaptador) · [Contribuidores](#contribuidores) · [Licencias](#licencias-y-créditos)
+[Rendimiento](#compatibilidad-y-rendimiento) · [Código](#código-del-port) · [Contribuidores](#contribuidores) · [Licencias](#licencias-y-créditos)
 
 > Necesitas tu propia copia del juego. Descarga **fifa-14-r36s.zip** en Releases. Los archivos automáticos «Source code» de GitHub solo contienen el repositorio. Respalda tus partidas y datos originales antes de instalar.
 
@@ -17,17 +24,17 @@
 | Edición de entrada | Android 1.3.6 (136) · APK completo con OBB y ARMv7 |
 | Firmware compatible | **DavOS** · Compatibilidad indicada por Dani |
 | Sistema | Linux ARM con ejecución ARMhf de 32 bits |
-| Adaptador | 116.7 MiB de descarga · 281.2 MiB descomprimido, sin contar tus datos |
+| Port | 116.7 MiB de descarga · 281.2 MiB descomprimido, sin contar tus datos |
 | Carpeta de entrada | `ports/fifa14/gamedata/` |
 
 ## Instalación
 
-1. Descomprime el ZIP del adaptador en `ports/`. Deja `FIFA 14.sh` junto a la carpeta `fifa14/`.
+1. Descomprime el ZIP del port en `ports/`. Deja `FIFA 14.sh` junto a la carpeta `fifa14/`.
 2. Coloca **un solo APK completo** en `ports/fifa14/gamedata/`. Debe contener el OBB y el motor ARMv7 de `com.ea.game.fifa14_row`. Un XAPK solo sirve si contiene esa misma edición completa.
 3. Abre **FIFA 14** desde Ports. Select + Start cancela la preparación. Vuelve a abrir para continuar. En Windows puedes usar `fifa14/PREPARAR DATOS.cmd`.
 4. Para comprobar el mando, abre **Jugar → Partido rápido**, cambia de equipo con R1 y confirma con A.
 
-**SHA-256 del APK base** · `e682d05ca382454f0198b3377d84933ae08987c5cda705c5811711bea51c09`. Este valor identifica el APK de entrada. El ZIP del adaptador tiene una suma distinta.
+**SHA-256 del APK base** · `e682d05ca382454f0198b3377d84933ae08987c5cda705c5811711bea51c09`. Este valor identifica el APK de entrada. El ZIP del port tiene una suma distinta.
 
 > Guarda el APK en el PC. En la consola, el preparador elimina de `gamedata/` los archivos de entrada usados cuando termina y verifica la instalación. Si falla o se cancela, los conserva para reanudarla. No crea copias de seguridad automáticas.
 
@@ -93,7 +100,7 @@ Conserva `fifa14/userdata/`, `fifa14/home/` y `fifa14/saves/` si existen y haz u
 |---|---|
 | La preparación rechaza el APK | Comprueba el SHA-256, el OBB integrado y la versión 136. Empieza sin mods. |
 | Se cierra al iniciar el motor | En la carpeta más reciente de `reports/run-*/`, revisa `game-dependencies.txt`, `graphics-audio.txt` y `game.log`. |
-| Falla la integridad | Consulta `integrity.log` y vuelve a extraer el adaptador completo. |
+| Falla la integridad | Consulta `integrity.log` y vuelve a extraer el port completo. |
 | No puedes mover jugadores en Plantilla | Activa el cursor con L3 y arrastra con A. Pulsa L3 de nuevo para volver a la navegación normal. |
 
 ## Verificar la descarga
@@ -115,23 +122,23 @@ En Linux
 sha256sum fifa-14-r36s.zip
 ```
 
-SHA-256 del adaptador · `c1383c6e0d245cbd809c7019839ad5c2d9630f86a37b347d92e241e9181bcb32`
+SHA-256 del port · `c1383c6e0d245cbd809c7019839ad5c2d9630f86a37b347d92e241e9181bcb32`
 
 </details>
 
-## Código del adaptador
+## Código del port
 
 [Lanzador](src/FIFA%2014.sh) · [Entrada y controles](src/fifa14/source/controls.c) · [Preparador](src/fifa14/preparar.py) · [Gestión de datos de entrada](src/fifa14/cleanup_sources.py) · [Compatibilidad](src/fifa14/compat/portcompat.sh)
 
-La carpeta [src/](src/) recoge archivos del adaptador para consulta. El ZIP de Releases incluye además los ejecutables, bibliotecas y herramientas de esta revisión.
+La carpeta [src/](src/) recoge archivos del port para consulta. El ZIP de Releases incluye además los ejecutables, bibliotecas y herramientas de esta revisión.
 
-Para [informar de un problema](https://github.com/Riosporteador124/fifa-14-r36s/issues), indica consola, firmware, versión del adaptador, edición de entrada y pasos para reproducirlo. Adjunta solo el fragmento pertinente del registro después de quitar datos personales. Evita subir archivos del juego o partidas.
+Para [informar de un problema](https://github.com/Riosporteador124/fifa-14-r36s/issues), indica consola, firmware, versión del port, edición de entrada y pasos para reproducirlo. Adjunta solo el fragmento pertinente del registro después de quitar datos personales. Evita subir archivos del juego o partidas.
 
 <details>
 <summary>Plantilla para informar de un problema</summary>
 
 ```text
-Juego y revisión del adaptador —
+Juego y revisión del port —
 Modelo de consola y firmware —
 Versión del juego original —
 Preparación en consola o Windows —
