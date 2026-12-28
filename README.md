@@ -75,14 +75,9 @@ El cambio entre menús y partido es automático. El cursor libre se desactiva al
 
 ## Compatibilidad y rendimiento
 
-| Escena | Mediana en R36S Max |
-|---|---|
-| Penales | 29,98 FPS |
-| Partido rápido | Alrededor de 29 FPS |
+**≈ 29,5 FPS estimados** en R36S Max. Las mediciones se mantuvieron cerca de 30 FPS.
 
-La trayectoria de los penales se comprobó en consola. Para los tiros libres se simularon 27 secuencias del motor. Queda pendiente comprobar una falta real durante un partido. Hay pruebas en dArkOS4Clone y falta validar físicamente la versión 2.3 en dArkOS RE.
-
-Las cifras de la guía de PortsDani corresponden a estas escenas. El rendimiento puede variar según la zona, la temperatura y el firmware.
+Queda pendiente validar los tiros libres durante un partido. Hay pruebas en dArkOS4Clone y falta validar físicamente la versión 2.3 en dArkOS RE.
 
 El motor se ejecuta en ARM de 32 bits. El kernel debe admitir ARMhf aunque el sistema sea ARM64. El contador muestra los FPS medidos frente al límite de 30. Una lectura de 24/30 indica 24 FPS en ese momento.
 
